@@ -1,0 +1,8 @@
+{
+  "name": "SALOM",
+  "description": "SALOM — An advanced local artificial intelligence platform with Ollama integration, local RAG knowledge base, and bilingual Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
